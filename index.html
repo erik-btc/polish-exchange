@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deutsch-Polnisch Karteikarten</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main-container">
+
+        <div class="header-container">
+            <h1 id="page-title">Deutsch-Polnisch Karteikarten</h1>
+            <div class="language-switcher">
+                <button id="lang-de" class="lang-btn active">DE</button>
+                <button id="lang-pl" class="lang-btn">PL</button>
+            </div>
+        </div>
+
+        <div class="card-container">
+            <div class="card">
+                <div class="card-front">
+                    <p id="word-display-front">...</p>
+                </div>
+                <div class="card-back">
+                    <p id="word-display-back">...</p>
+                </div>
+            </div>
+        </div>
+
+        <button id="next-btn">Nächste Karte</button>
+
+        <div id="controls">
+          <p id="counter-display">Richtig: 0 von 0</p>
+          <div style="display: flex; gap: 10px;">
+            <button id="correct-btn">Richtig gewusst</button>
+            <button id="restart-btn">Neustarten</button>
+          </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
